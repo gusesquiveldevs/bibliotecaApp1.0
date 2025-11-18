@@ -36,7 +36,7 @@ class Usuario:
         if libro.disponible:
             libro.disponible = False
             self.libros_prestados.append(libro)
-            return f"✅ {self.nombre} ha prestado el libro '{libro.titulo}'."
+            return f"✅ el libro '{libro.titulo}' ha sido prestado al usuario {self.nombre.upper()} ."
         else:
             return f"❌ El libro '{libro.titulo}' no está disponible."
 
