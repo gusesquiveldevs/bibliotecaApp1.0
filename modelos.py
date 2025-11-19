@@ -1,7 +1,7 @@
 # ==========================================================
 # CLASES DEL SISTEMA
+# clase libro, usuario y biblioteca
 # ==========================================================
-
 class Libro:
     def __init__(self, titulo, autor):
         self.titulo = titulo
@@ -52,9 +52,9 @@ class Usuario:
     def to_dict(self):
         return {
             "nombre": self.nombre,
-            "id_usuario": self.id_usuario,
+            "id_usuario": self.usuario_id,
             "libros_prestados": [libro.titulo for libro in self.libros_prestados]
-        }
+    }
 
 class Biblioteca:
     def __init__(self):
